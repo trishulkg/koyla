@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T23:43:10+00:00",
+  "title": "Design System: Koyla",
+  "extensions": {
+    "colorMeta": {
+      "wood": {
+        "role": "neutral",
+        "displayName": "Pale Wood",
+        "canonical": "#dcc6a6",
+        "tonalRamp": [
+          "#0f0a04",
+          "#2f2516",
+          "#51422d",
+          "#756348",
+          "#9a8668",
+          "#beab90",
+          "#decfb8",
+          "#f9eddb"
+        ]
+      },
+      "char": {
+        "role": "neutral",
+        "displayName": "Char",
+        "canonical": "#140c07",
+        "tonalRamp": [
+          "#0d0a09",
+          "#2b2522",
+          "#4b433e",
+          "#6e645d",
+          "#92877f",
+          "#b6aca5",
+          "#d8cfc9",
+          "#f4ede8"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1d130b",
+        "tonalRamp": [
+          "#0e0a08",
+          "#2b2520",
+          "#4c433c",
+          "#70635a",
+          "#94867c",
+          "#b8aba2",
+          "#d9cfc7",
+          "#f5ede6"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "canonical": "#f5e9d5",
+        "tonalRamp": [
+          "#0d0b07",
+          "#2b261d",
+          "#4c4437",
+          "#6e6554",
+          "#928876",
+          "#b7ad9c",
+          "#d8d0c2",
+          "#f4eee3"
+        ]
+      },
+      "cream-dim": {
+        "role": "neutral",
+        "displayName": "Dim Cream",
+        "canonical": "#d9c6a8",
+        "tonalRamp": [
+          "#0f0a05",
+          "#2e2517",
+          "#50432f",
+          "#73644a",
+          "#98866a",
+          "#bcac92",
+          "#ddcfba",
+          "#f8eddc"
+        ]
+      },
+      "saffron": {
+        "role": "primary",
+        "displayName": "Saffron",
+        "canonical": "#f2a516",
+        "tonalRamp": [
+          "#180600",
+          "#401c00",
+          "#6b3600",
+          "#975400",
+          "#c07700",
+          "#e29f35",
+          "#fec678",
+          "#ffe6ab"
+        ]
+      },
+      "saffron-hi": {
+        "role": "primary",
+        "displayName": "Saffron Bright",
+        "canonical": "#ffbb36",
+        "tonalRamp": [
+          "#170700",
+          "#3e1e00",
+          "#673900",
+          "#925800",
+          "#ba7b00",
+          "#dca234",
+          "#f9c878",
+          "#ffe8ab"
+        ]
+      },
+      "ember-light": {
+        "role": "light",
+        "displayName": "Ember Light",
+        "canonical": "#ff963c",
+        "tonalRamp": [
+          "#1b0300",
+          "#461400",
+          "#752c00",
+          "#a34800",
+          "#ce6b00",
+          "#f0954c",
+          "#ffbe85",
+          "#ffe0b4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The page's one h1, condensed and heavy."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Story and close-section h2s."
+      },
+      "scene": {
+        "displayName": "Scene",
+        "purpose": "Uppercase words set into the photograph behind the pot; size fitted by script."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "The price, tabular, with a raised rupee sign."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Exploded-layer names and the brand wordmark."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running copy at 30 to 44ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons and pills."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pill-rest",
+        "value": "0 .5rem 1.4rem -.6rem rgba(20, 12, 7, .55)",
+        "purpose": "Primary pill at rest."
+      },
+      {
+        "name": "pill-lift",
+        "value": "0 .9rem 1.8rem -.7rem rgba(20, 12, 7, .6)",
+        "purpose": "Primary pill on hover, with a 2px rise."
+      },
+      {
+        "name": "header-pill",
+        "value": "0 .4rem 1rem -.5rem rgba(20, 12, 7, .5)",
+        "purpose": "Header order pill."
+      },
+      {
+        "name": "toast",
+        "value": "0 1rem 2.5rem -1rem rgba(0, 0, 0, .6)",
+        "purpose": "Toast."
+      },
+      {
+        "name": "layer-disc",
+        "value": "inset 0 0 0 1px rgba(255, 235, 200, .12), inset 0 -2.2rem 3rem -1rem rgba(10, 5, 2, .55)",
+        "purpose": "Exploded layer disc faces."
+      },
+      {
+        "name": "text-on-dark",
+        "value": "0 .1em .5em rgba(10, 5, 2, .5)",
+        "purpose": "Cream headlines over the dark photo (text-shadow)."
+      }
+    ],
+    "lighting": [
+      {
+        "name": "ember-spotlight",
+        "value": "radial-gradient(ellipse 34% 46% at 34% 58%, rgba(255, 150, 60, .10), rgba(255, 150, 60, 0) 70%)",
+        "purpose": "Warm light on the pot once the kitchen goes dark."
+      },
+      {
+        "name": "low-key-vignette",
+        "value": "radial-gradient(ellipse 52% 66% at 36% 58%, rgba(18, 9, 3, .05) 0%, rgba(18, 9, 3, .62) 58%, rgba(12, 7, 3, .95) 100%)",
+        "purpose": "The lights going down over the same photograph."
+      },
+      {
+        "name": "edge-vignette",
+        "value": "radial-gradient(ellipse 50% 50% at 50% 50%, rgba(20, 12, 7, 0) 66%, #140c07 100%)",
+        "purpose": "Fades the scene edges into char during the push-in."
+      },
+      {
+        "name": "leader-line",
+        "value": "linear-gradient(90deg, rgba(245, 233, 213, .1), rgba(245, 233, 213, .8))",
+        "purpose": "1px layer-label leader."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Every transition: chrome colour, chips, button lift, toast."
+      },
+      {
+        "name": "chrome-colour",
+        "value": ".5s",
+        "purpose": "Header ink-to-cream switch."
+      },
+      {
+        "name": "chip-expand",
+        "value": ".45s / label .55s",
+        "purpose": "Step chip padding and name reveal."
+      },
+      {
+        "name": "button-lift",
+        "value": ".35s",
+        "purpose": "Primary pill rise on hover."
+      },
+      {
+        "name": "toast-in",
+        "value": "opacity .35s, translate .5s; dismiss after 4.2s",
+        "purpose": "Toast entry."
+      },
+      {
+        "name": "scroll-scrub",
+        "value": "scroll-linked, 760svh story, 100svh sticky stage",
+        "purpose": "The scene is scrubbed by scroll, not timed."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: six stacked still frames, smooth scroll off",
+        "purpose": "Reduced-motion fallback."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "max-aspect-ratio: 4/5"
+      },
+      {
+        "name": "narrow",
+        "value": "max-width: 380px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Saffron pill with ink text; every primary action.",
+      "html": "<button class=\"ds-btn\">Order a handi</button>",
+      "css": ":host{--wood:#dcc6a6;--char:#140c07;--ink:#1d130b;--cream:#f5e9d5;--cream-dim:#d9c6a8;--saffron:#f2a516;--saffron-hi:#ffbb36;--display:\"Anek Latin\",\"Arial Narrow\",sans-serif;--body:\"Hind\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.85rem 1.7rem .75rem;border:0;border-radius:999px;cursor:pointer;background:var(--saffron);color:var(--ink);font:600 1.05rem/1 var(--body);box-shadow:0 .5rem 1.4rem -.6rem rgba(20,12,7,.55);transition:transform .35s var(--ease),background .4s,box-shadow .35s} .ds-btn:hover{background:var(--saffron-hi);transform:translateY(-2px);box-shadow:0 .9rem 1.8rem -.7rem rgba(20,12,7,.6)} .ds-btn:active{transform:translateY(0)} .ds-btn:focus-visible{outline:2px solid #f2a516;outline-offset:3px;}"
+    },
+    {
+      "name": "Large Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary-large",
+      "description": "The close-section order button.",
+      "html": "<button class=\"ds-btn-big\">Order a handi</button>",
+      "css": ":host{--wood:#dcc6a6;--char:#140c07;--ink:#1d130b;--cream:#f5e9d5;--cream-dim:#d9c6a8;--saffron:#f2a516;--saffron-hi:#ffbb36;--display:\"Anek Latin\",\"Arial Narrow\",sans-serif;--body:\"Hind\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-btn-big{display:inline-flex;align-items:center;min-height:3.75rem;padding:1rem 2.2rem .9rem;border:0;border-radius:999px;cursor:pointer;background:var(--saffron);color:var(--ink);font:600 1.15rem/1 var(--body);box-shadow:0 .5rem 1.4rem -.6rem rgba(20,12,7,.55);transition:transform .35s var(--ease),background .4s} .ds-btn-big:hover{background:var(--saffron-hi);transform:translateY(-2px)} .ds-btn-big:active{transform:translateY(0)} .ds-btn-big:focus-visible{outline:2px solid #f2a516;outline-offset:3px;}"
+    },
+    {
+      "name": "Header Order Pill",
+      "kind": "button",
+      "refersTo": "header-order",
+      "description": "Ink pill over the wood stage; cream pill once dark; saffron on hover.",
+      "html": "<div class=\"ds-hdr\"><a class=\"ds-hdr-pill\" href=\"#\">Order a handi</a><span class=\"ds-hdr-dark\"><a class=\"ds-hdr-pill\" href=\"#\">Order a handi</a></span></div>",
+      "css": ":host{--wood:#dcc6a6;--char:#140c07;--ink:#1d130b;--cream:#f5e9d5;--cream-dim:#d9c6a8;--saffron:#f2a516;--saffron-hi:#ffbb36;--display:\"Anek Latin\",\"Arial Narrow\",sans-serif;--body:\"Hind\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-hdr{display:flex;gap:1rem;padding:1rem;background:var(--wood)} .ds-hdr-dark{padding:.5rem;background:var(--char);border-radius:999px} .ds-hdr-pill{display:inline-block;font:600 .95rem/1 var(--body);text-decoration:none;padding:.72rem 1.15rem .62rem;border-radius:999px;background:var(--ink);color:var(--cream);box-shadow:0 .4rem 1rem -.5rem rgba(20,12,7,.5);transition:background .3s,color .3s} .ds-hdr-dark .ds-hdr-pill{background:var(--cream);color:var(--char)} .ds-hdr-pill:hover,.ds-hdr-dark .ds-hdr-pill:hover{background:var(--saffron);color:var(--ink)} .ds-hdr-pill:active{transform:translateY(1px)} .ds-hdr-pill:focus-visible{outline:2px solid #f2a516;outline-offset:3px;}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "description": "Secondary action beside a primary pill, with a stroked down arrow.",
+      "html": "<a class=\"ds-link\" href=\"#\">Watch it cook <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 2v11M3.5 8.5 8 13l4.5-4.5\"/></svg></a>",
+      "css": ":host{--wood:#dcc6a6;--char:#140c07;--ink:#1d130b;--cream:#f5e9d5;--cream-dim:#d9c6a8;--saffron:#f2a516;--saffron-hi:#ffbb36;--display:\"Anek Latin\",\"Arial Narrow\",sans-serif;--body:\"Hind\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--ink);font:600 1.0625rem/1.55 var(--body);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.2em} .ds-link svg{width:1rem;height:1rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round} .ds-link:hover{text-decoration-thickness:2.5px} .ds-link:active{opacity:.8} .ds-link:focus-visible{outline:2px solid #f2a516;outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Step Rail",
+      "kind": "nav",
+      "refersTo": "step-chip",
+      "description": "Pill chips, one per story step; the current one turns saffron and shows its name.",
+      "html": "<nav class=\"ds-steps\"><a href=\"#\" aria-current=\"step\"><b>1</b><span>Full-bleed hero</span></a><a href=\"#\"><b>2</b><span>Low-key light</span></a><a href=\"#\"><b>3</b><span>Type in the scene</span></a></nav>",
+      "css": ":host{--wood:#dcc6a6;--char:#140c07;--ink:#1d130b;--cream:#f5e9d5;--cream-dim:#d9c6a8;--saffron:#f2a516;--saffron-hi:#ffbb36;--display:\"Anek Latin\",\"Arial Narrow\",sans-serif;--body:\"Hind\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-steps{display:flex;gap:.4rem;padding:1rem;background:var(--wood)} .ds-steps a{display:flex;align-items:center;gap:.45rem;height:2.4rem;min-width:2.4rem;padding:0 .78rem;border-radius:999px;text-decoration:none;background:rgba(20,12,7,.78);color:var(--cream);border:1px solid rgba(245,233,213,.14);font:700 1rem/1 var(--display);font-stretch:90%;transition:background .45s var(--ease),padding .45s var(--ease)} .ds-steps b{font-variant-numeric:tabular-nums} .ds-steps span{max-width:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .55s var(--ease),opacity .3s} .ds-steps a[aria-current=step]{background:var(--saffron);color:var(--ink);border-color:transparent;padding:0 1.05rem} .ds-steps a[aria-current=step] span{max-width:12rem;opacity:1} .ds-steps a:hover:not([aria-current]){background:rgba(20,12,7,.95)} .ds-steps a:active{transform:scale(.97)} .ds-steps a:focus-visible{outline:2px solid #f2a516;outline-offset:3px;}"
+    },
+    {
+      "name": "Layer Label",
+      "kind": "custom",
+      "description": "Thin cream leader line into a condensed name and a dim-cream description, inside the exploded view.",
+      "html": "<div class=\"ds-labels\"><div class=\"ds-label\"><b>Birista</b><span>Onions fried slowly until deep brown</span></div><div class=\"ds-label\"><b>Basmati</b><span>Aged long-grain, boiled to seventy percent</span></div></div>",
+      "css": ":host{--wood:#dcc6a6;--char:#140c07;--ink:#1d130b;--cream:#f5e9d5;--cream-dim:#d9c6a8;--saffron:#f2a516;--saffron-hi:#ffbb36;--display:\"Anek Latin\",\"Arial Narrow\",sans-serif;--body:\"Hind\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-labels{display:grid;gap:1.2rem;padding:1.5rem;background:var(--char)} .ds-label{position:relative;display:grid;gap:.1rem;width:15rem;padding-left:4.6rem;color:var(--cream)} .ds-label::before{content:\"\";position:absolute;left:0;top:.78rem;width:3.8rem;height:1px;background:linear-gradient(90deg,rgba(245,233,213,.1),rgba(245,233,213,.8))} .ds-label b{font:700 1.35rem/1.05 var(--display);font-stretch:85%} .ds-label span{font:400 .92rem/1.35 var(--body);color:var(--cream-dim)}"
+    },
+    {
+      "name": "Price Block",
+      "kind": "custom",
+      "refersTo": "numeral",
+      "description": "Condensed tabular price with a raised rupee sign and a dim note.",
+      "html": "<div class=\"ds-price\"><p class=\"ds-num\"><span>₹</span>289</p><p class=\"ds-note\">Serves two · demo price</p></div>",
+      "css": ":host{--wood:#dcc6a6;--char:#140c07;--ink:#1d130b;--cream:#f5e9d5;--cream-dim:#d9c6a8;--saffron:#f2a516;--saffron-hi:#ffbb36;--display:\"Anek Latin\",\"Arial Narrow\",sans-serif;--body:\"Hind\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-price{padding:1.5rem;background:var(--char);color:var(--cream)} .ds-num{margin:0;font:800 clamp(4rem,8vw,6rem)/.85 var(--display);font-stretch:80%;letter-spacing:-.03em;font-variant-numeric:tabular-nums} .ds-num span{font-weight:600;font-size:.62em;vertical-align:.38em;margin-right:.04em} .ds-note{margin:.5rem 0 0;font:400 1.0625rem/1.55 var(--body);color:var(--cream-dim)}"
+    },
+    {
+      "name": "Toast",
+      "kind": "card",
+      "refersTo": "toast",
+      "description": "Cream notice card for the honest demo message.",
+      "html": "<div class=\"ds-toast\" role=\"status\">Koyla is a fictional kitchen, so this demo takes no orders. Nothing was charged.</div>",
+      "css": ":host{--wood:#dcc6a6;--char:#140c07;--ink:#1d130b;--cream:#f5e9d5;--cream-dim:#d9c6a8;--saffron:#f2a516;--saffron-hi:#ffbb36;--display:\"Anek Latin\",\"Arial Narrow\",sans-serif;--body:\"Hind\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-toast{width:min(30rem,calc(100vw - 2rem));background:var(--cream);color:var(--ink);padding:.95rem 1.2rem .85rem;border-radius:1rem;box-shadow:0 1rem 2.5rem -1rem rgba(0,0,0,.6);font:400 1rem/1.4 var(--body)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Cook's Hand",
+    "overview": "One photograph is the stage and the scroll is the cook's hand. Everything on the page is either the scene itself (pale wood, steel handi, rice, coal light) or a thin layer of chrome laid over it, and the chrome takes its colour from whatever the scene is doing: ink on daylight wood, cream once the kitchen goes dark. Nothing cuts away from the scene; type is set into it, light falls across it, and the pot comes apart inside it.\n\nThe world runs from daylight to char. Its materials are the photo's own: pale wood for the opening ground, char-black for the dark kitchen, a warm ember light that exists only as light (radial glows and drifting sparks, never a fill), and saffron as the one colour a visitor can press. Type is condensed and heavy like hand-painted dhaba signage, sitting on a quiet, warm Hind body. The only rejected path recorded here is the one the direction refused: the category default of hero image, menu grid and testimonials.",
+    "keyCharacteristics": [
+      "One full-bleed photograph per page, carried through every state rather than swapped.",
+      "Chrome colour follows the stage: ink over wood, cream over char.",
+      "Saffron is the single action colour; every pressable primary is a saffron pill with ink text.",
+      "Condensed, extra-bold Anek Latin for every display role, tight leading (0.78 to 0.9).",
+      "Thin cream leader lines, not boxes or cards, label things inside the scene."
+    ],
+    "rules": [
+      {
+        "name": "The One Saffron Rule",
+        "body": "Saffron marks what can be pressed or what is current, nothing else. If a saffron element cannot be clicked and is not the active step or the price on the order block, it is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stage Sets the Ink Rule",
+        "body": "Chrome over the stage takes its colour from the stage's state: ink while the ground is wood, cream once it is char. Never fix chrome to one colour over a stage that changes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Masala Stays in the Photo Rule",
+        "body": "The reds and browns of the food belong to the photograph. Interface colour never borrows them.",
+        "section": "colors"
+      },
+      {
+        "name": "The Condensed Voice Rule",
+        "body": "Every display role is Anek Latin at 800 or 700 weight and under 90% width, with negative tracking. Never set a display line in Hind, at regular width, or with positive tracking.",
+        "section": "typography"
+      },
+      {
+        "name": "The Light Is the Lighting Rule",
+        "body": "Darkness and glow are made by gradients and the canvas over the photograph, never by swapping in a different image or a flat dark fill.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep one photograph as the stage and change it with light, camera and type, not with cuts.",
+      "Do make every primary action a saffron (#f2a516) pill with ink (#1d130b) text, going to #ffbb36 on hover.",
+      "Do switch chrome from ink to cream when the stage turns from wood to char.",
+      "Do set every display line in Anek Latin at 700 to 800 weight, 75% to 90% width, with negative tracking.",
+      "Do label things inside the scene with thin cream leader lines and Title type, not boxes.",
+      "Do use soft, warm, downward shadows (for example `0 .5rem 1.4rem -.6rem rgba(20, 12, 7, .55)`) on pills and the toast.",
+      "Do keep ember (#ff963c) as light only: low-alpha radial glow and canvas sparks."
+    ],
+    "donts": [
+      "Don't use the category default of a hero image, menu grid and testimonials.",
+      "Don't use saffron on anything that cannot be pressed and is not the current step or the order price.",
+      "Don't use masala reds from the food as interface colours.",
+      "Don't use hard offset shadows or square-cornered controls; controls are pills.",
+      "Don't set display type in Hind, at regular width, or uppercase outside the in-scene Scene role.",
+      "Don't darken the stage with a flat fill or a swapped image; darkness is gradient light over the same photo."
+    ]
+  }
+}
