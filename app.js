@@ -200,7 +200,7 @@
 
   /* ---------- render one stage at story position s6 (0..6) ---------- */
   function interp(list, s, keys) {
-    const i = Math.min(list.length - 1, Math.floor(s));
+    const i = Math.max(0, Math.min(list.length - 1, Math.floor(s)));
     const j = Math.min(list.length - 1, i + 1);
     const e = smooth(clamp((s - i - 0.22) / 0.56));   // hold each state at both ends of its segment
     const out = {};
@@ -212,7 +212,7 @@
   }
 
   function render(st, s6, dt) {
-    const s = Math.min(5, s6);
+    const s = clamp(s6, 0, 5);
     const explodeT = clamp((s6 - 5) / 0.85);
     const cam0 = interp(tall ? CAM.tall : CAM.wide, s, ['z', 'f', 'a']);
     const look = interp(LOOK, s, LOOK_KEYS);
@@ -260,7 +260,7 @@
   let lastT = performance.now();
   function frame(now) {
     raf = 0;
-    const dt = Math.min(0.05, (now - lastT) / 1000); lastT = now;
+    const dt = clamp((now - lastT) / 1000, 0, 0.05); lastT = now;
     current = lerp(current, target, 1 - Math.pow(0.0009, dt));
     if (Math.abs(current - target) < 0.0004) current = target;
     const s6 = current * 6;
