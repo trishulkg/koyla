@@ -44,7 +44,8 @@
   const LOOK_KEYS = Object.keys(LOOK[0]);
 
   let vw = 0, vh = 0, tall = false, sw = 0, sh = 0, storyTop = 0, storyLen = 1;
-  let target = 0, current = 0, lastStep = -1, raf = 0;
+  let target = 0, current = 0, lastStep = -1, raf = 0, sceneMoving = false, lastFg = -1;
+  const st0Dirty = () => stages.forEach(st => { st.lastS6 = null; });
 
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const lerp = (a, b, t) => a + (b - a) * t;
@@ -118,8 +119,9 @@
     const w1 = st.t1.offsetWidth || 1, w2 = st.t2.offsetWidth || 1;
     st.t1.style.fontSize = (100 * want / w1) + 'px';
     st.t2.style.fontSize = (100 * want / w2) + 'px';
-    st.canvas.width = Math.round(vw * Math.min(devicePixelRatio, 2));
-    st.canvas.height = Math.round(vh * Math.min(devicePixelRatio, 2));
+    const cr = Math.min(devicePixelRatio, tall ? 1.25 : 2);   // soft steam needs no retina canvas
+    st.canvas.width = Math.round(vw * cr);
+    st.canvas.height = Math.round(vh * cr);
     st.D = st.stack.getBoundingClientRect().width || 300;
   }
 
@@ -213,6 +215,7 @@
 
   function render(st, s6, dt) {
     const s = clamp(s6, 0, 5);
+    if (st.lastS6 === s6 && st.lastLook) { drawAir(st, st.lastLook, st.lastCam, dt); return st.lastLook; }
     const explodeT = clamp((s6 - 5) / 0.85);
     const cam0 = interp(tall ? CAM.tall : CAM.wide, s, ['z', 'f', 'a']);
     const look = interp(LOOK, s, LOOK_KEYS);
@@ -225,13 +228,10 @@
     st.blurImg.style.opacity = look.blur;
     st.closeImg.style.opacity = look.close;
     st.type.style.opacity = look.type;
-    st.type.style.filter = look.blur > 0.02 ? `blur(${(look.blur * 3).toFixed(2)}px)` : 'none';
+    st.root.classList.toggle('soft', look.blur > 0.5);
     const bg = mix(WOOD, CHAR, look.dark);
     st.root.style.backgroundColor = bg;
     st.scene.style.setProperty('--stagebg', bg);
-    const grade = look.dark > 0.01 ? `brightness(${(1 - 0.16 * look.dark).toFixed(3)}) contrast(${(1 + 0.08 * look.dark).toFixed(3)})` : 'none';
-    st.pot.style.filter = grade;
-    st.closeImg.style.filter = grade;
     st.root.style.setProperty('--fg', mix(INK, CREAM, look.dark));
     st.root.classList.toggle('dark', look.dark > 0.5);
 
@@ -252,7 +252,8 @@
     st.explode.classList.toggle('on', look.stack > 0.01);
     if (look.stack > 0.01) placeStack(st, explodeT, look.stack);
 
-    drawAir(st, look, { z: cam0.z, tx, ty }, dt);
+    st.lastS6 = s6; st.lastLook = look; st.lastCam = { z: cam0.z, tx, ty };
+    drawAir(st, look, st.lastCam, dt);
     return look;
   }
 
@@ -264,6 +265,8 @@
     current = lerp(current, target, 1 - Math.pow(0.0009, dt));
     if (Math.abs(current - target) < 0.0004) current = target;
     const s6 = current * 6;
+    const moving = current !== target;
+    if (moving !== sceneMoving) { sceneMoving = moving; stages[0].scene.style.willChange = moving ? 'transform' : 'auto'; }
     const look = render(stages[0], s6, dt);
     setChrome(look.dark, Math.round(clamp(s6 - 0.25, 0, 5)));
     const busy = current !== target || ((look.steam > 0.02 || look.dark > 0.05) && current < 1);
@@ -271,7 +274,8 @@
   }
 
   function setChrome(dark, step) {
-    document.documentElement.style.setProperty('--fg', mix(INK, CREAM, dark));
+    const q = Math.round(dark * 40);
+    if (q !== lastFg) { lastFg = q; document.documentElement.style.setProperty('--fg', mix(INK, CREAM, q / 40)); }
     body.classList.toggle('is-dark', dark > 0.5);
     if (step !== lastStep) {
       lastStep = step;
@@ -320,9 +324,14 @@
   addEventListener('load', () => ('requestIdleCallback' in window ? requestIdleCallback(loadClose, { timeout: 1500 }) : setTimeout(loadClose, 600)));
 
   addEventListener('scroll', onScroll, { passive: true });
-  addEventListener('resize', () => { measure(); if (RM) renderStill(); onScroll(); });
+  let sized = '';
+  addEventListener('resize', () => {
+    const key = innerWidth + 'x' + (firstStage.clientHeight || innerHeight);
+    if (key === sized) return;           // phone URL bar showing/hiding: nothing to re-lay out
+    sized = key; st0Dirty(); measure(); if (RM) renderStill(); onScroll();
+  });
   reduce.addEventListener?.('change', () => location.reload());
-  const start = () => { measure(); if (RM) renderStill(); onScroll(); current = target; };
+  const start = () => { sized = innerWidth + 'x' + (firstStage.clientHeight || innerHeight); measure(); if (RM) renderStill(); onScroll(); current = target; };
   if (document.fonts && document.fonts.load) document.fonts.load('800 100px "Anek Latin"').then(start, start);
   start();
 })();
